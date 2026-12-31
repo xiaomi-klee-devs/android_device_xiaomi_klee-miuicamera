@@ -81,6 +81,8 @@ odm/etc/camera/163_free.png
 odm/etc/camera/164_fc400.png
 odm/etc/camera/165_c_50d.png
 odm/etc/camera/166_revert.png
+odm/etc/camera/167_cc.png
+odm/etc/camera/168_nc.png
 odm/etc/camera/AIGesture/buling_1s.png
 odm/etc/camera/AIGesture/buling_2s.png
 odm/etc/camera/AIGesture/buling_3s.png
